@@ -1,5 +1,4 @@
-build/
-build-xcode/
-build-universal/
+/build/
+/build-*/
 .vs/
 .DS_Store
