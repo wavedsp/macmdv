@@ -1,0 +1,5 @@
+build/
+build-xcode/
+build-universal/
+.vs/
+.DS_Store
